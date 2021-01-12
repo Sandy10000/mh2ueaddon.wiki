@@ -1,5 +1,5 @@
 [[home]]  
 [[download]]  
 [[install]]  
-[[enable an add on]]
+[[enable an add on]]  
 [[export body and clothes separately]]
