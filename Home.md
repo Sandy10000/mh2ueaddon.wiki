@@ -11,7 +11,7 @@ The goal is to replace the UE4 3rd person template SK_Mannequin with a Makehuman
 1. Community - Socket: Check Accept connections
 
 ## 2. Working with Blender  
- - If you don't need to do any additional work in blender, specify the folder and file name and press the run button.
+ - If you don't need to do any additional work in blender, press the Import button, specify the folder / file name, and press the Export in FBX format button.
 
 ## 3. Working with Unreal Engine  
 1. Create a new project using a third-person template.  
