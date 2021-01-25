@@ -1,0 +1,1 @@
+Adds 15 bones that do not exist in makehuman's Game engine skeleton but do exist in UE4_Mannequin_Skeleton. No weights are applied. An error will occur if you try to add a child bone without adding a parent bone.
