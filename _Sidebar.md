@@ -3,4 +3,5 @@
 - [[install]]  
 - [[enable an add on]]  
 - [[export body and clothes separately]]
+- [[Add bones]]
 - [[Use Unreal Engine eye]]
