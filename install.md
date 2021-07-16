@@ -1,2 +1,2 @@
-![](https://github.com/Sandy10000/mh2ueaddonwiki/blob/main/install1.png)  
-![](https://github.com/Sandy10000/mh2ueaddonwiki/blob/main/install2.png)
+![](https://Sandy10000.github.io/wiki/mh2ueaddon/install1.png)  
+![](https://Sandy10000.github.io/wiki/mh2ueaddon/install2.png)
