@@ -1,1 +1,1 @@
-![](https://Sandy10000.github.io/wiki/mh2ueaddon/download.png)
+![](https://Sandy10000.github.io/parts/image/mh2ue/download.png)
